@@ -64,6 +64,10 @@ Reusable Terraform modules, remote state, Dev/UAT/Prod separation, CI validation
 
 ---
 
+## Visual Portfolio Update
+
+Each flagship repository now includes a visual preview in its README so recruiters can quickly understand the business problem, technical approach and output design before reading the full documentation.
+
 ## 🛠️ Technical Stack
 
 ### Cyber Security
